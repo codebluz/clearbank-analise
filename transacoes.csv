@@ -1,0 +1,21 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,3500.00,Salário janeiro,salario
+2,2026-01-12,CLI002,debito,180.50,Supermercado,compra
+3,2026-01-18,CLI003,debito,89.90,Internet residencial,conta
+4,2026-01-25,CLI004,credito,1250.00,Serviço freelance,servico
+5,2026-02-03,CLI001,debito,220.00,Conta de energia,conta
+6,2026-02-10,CLI002,credito,4200.00,Salário fevereiro,salario
+7,2026-02-14,CLI003,credito,15000.00,Transferência recebida,transferencia
+8,2026-02-22,CLI004,debito,450.75,Manutenção do carro,transporte
+9,2026-03-01,CLI001,credito,3500.00,Salário março,salario
+10,2026-03-08,CLI002,debito,99.90,Streaming,assinatura
+11,2026-03-15,CLI003,debito,680.40,Compra de equipamentos,compra
+12,2026-03-28,CLI004,credito,11250.00,Pagamento de projeto,servico
+13,2026-04-04,CLI001,debito,145.30,Supermercado,compra
+14,2026-04-12,CLI002,credito,4300.00,Salário abril,salario
+15,2026-04-20,CLI003,debito,75.00,Plano de celular,conta
+abc,2026-04-21,CLI005,debito,50.00,Identificador inválido,compra
+17,2026-04-22,,credito,900.00,Cliente não informado,servico
+18,22-04-2026,CLI002,debito,35.00,Data fora do padrão,compra
+19,2026-04-24,CLI003,pagamento,120.00,Tipo inválido,conta
+20,2026-04-25,CLI004,debito,valor,Valor inválido,compra
